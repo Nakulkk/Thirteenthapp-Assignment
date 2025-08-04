@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="To give answer click on the Question"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="24sp"
+            android:layout_margin="14dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MCQ"
+            android:textStyle="bold"
+            android:textSize="30sp"
+            android:layout_margin="14dp"/>
+
+        <TextView
+            android:id="@+id/question1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Q1: What is H₂O called?"
+            android:layout_gravity="center"
+            android:layout_margin="12dp"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/question2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Q2: Who was the first man on the Moon?"
+            android:layout_gravity="center"
+            android:layout_margin="12dp"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/question3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Q3: What is the first planet in the solar system?"
+            android:layout_gravity="center"
+            android:layout_margin="12dp"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/question4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Q4: What is HCl called?"
+            android:layout_gravity="center"
+            android:layout_margin="12dp"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/question5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Q5: What is the 2nd planet in the solar system?"
+            android:layout_gravity="center"
+            android:layout_margin="12dp"
+            android:textSize="20sp" />
+
+    </LinearLayout>
+</ScrollView>
